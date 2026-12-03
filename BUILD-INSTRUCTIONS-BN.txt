@@ -1,0 +1,15 @@
+INDOORIA APK BUILD - GitHub Actions
+
+1) GitHub repository mahfuzmahmud/APP open korun.
+2) Add file > Upload files e click korun.
+3) Ei ZIP extract kore vitore thaka shob file/folder (including .github folder) upload area te drag & drop korun.
+   IMPORTANT: README.md replace korar proyojon hole replace korun. Folder structure root-e thakbe:
+   app/, gradle/, .github/, build.gradle.kts, settings.gradle.kts, gradle.properties
+4) Commit changes korun.
+5) GitHub repository-r Actions tab e jan.
+6) "Build Indooria APK" workflow select korun. Run workflow button thakle click korun.
+7) Build complete hole green check mark dekhabe. Workflow run open kore niche Artifacts theke
+   Indooria-Android-APK download korun.
+8) ZIP artifact extract kore app-debug.apk Android phone-e copy kore install korun.
+
+Note: Eta debug APK. Play Store release-er jonno alada private signing key ebong release build lagbe.

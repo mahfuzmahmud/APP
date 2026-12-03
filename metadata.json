@@ -1,0 +1,6 @@
+{
+  "name": "Indooria",
+  "description": "Offline-first business management, accounting, inventory, production, and reporting app for Indooria handmade home decor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
